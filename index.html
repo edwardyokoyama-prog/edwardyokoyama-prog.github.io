@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Edward Yokoyama — Marketing Portfolio</title>
+<meta name="description" content="Marketing portfolio of Edward Yokoyama, University of Utah David Eccles School of Business student: Starbucks brand strategy, Delta Chi TikTok, and AAPI Student in Business outreach." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f3f3ef;
+    --surface:#ffffff;
+    --ink:#141412;
+    --muted:#5c5c56;
+    --line:#e6e6de;
+    --red:#be0000;
+    --red-dark:#8f0000;
+    --green:#0b3d2e;
+    --green-bright:#00704a;
+    --ny:#dbeeff;
+    --tokyo:#ffe3ec;
+    --utah:#ffe8d1;
+    --chip:#141412;
+    --chip-ink:#fff;
+    --shadow:0 12px 32px rgba(0,0,0,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121210;
+      --bg-soft:#1a1a18;
+      --surface:#1c1c1a;
+      --ink:#f5f5f0;
+      --muted:#b8b8ae;
+      --line:#2e2e2a;
+      --red:#ff4d4d;
+      --green:#0f4d3a;
+      --green-bright:#2fb380;
+      --ny:#1e3448;
+      --tokyo:#3d2430;
+      --utah:#3d2d1d;
+      --chip:#f5f5f0;
+      --chip-ink:#111;
+      --shadow:0 12px 32px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+  a{color:inherit}
+  button,[role="button"]{min-height:44px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.02em}
+  .brand-mark{width:38px;height:38px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px}
+  .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+  .nav a{text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:999px}
+  .nav a:hover{background:var(--bg-soft)}
+  @media(max-width:640px){.nav a{padding:10px 8px;font-size:13px}.brand span.name{display:none}}
+
+  /* Hero */
+  .hero{padding:56px 0 28px}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:500;display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--red);display:inline-block}
+  h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:.95;letter-spacing:-.03em;margin:0}
+  h1{font-size:clamp(48px,9vw,92px);font-weight:800;max-width:10ch;margin-top:14px}
+  h1 em{font-style:normal;color:var(--red)}
+  .hero-sub{font-size:clamp(18px,2.4vw,22px);line-height:1.5;color:var(--muted);max-width:640px;margin:20px 0 0}
+  .hero-sub strong{color:var(--ink)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;min-height:48px}
+  .btn-primary{background:var(--ink);color:var(--bg)}
+  .btn-secondary{background:transparent;color:var(--ink)}
+  .btn-red{background:var(--red);border-color:var(--red);color:#fff}
+  @media(prefers-color-scheme:dark){.btn-red{color:#111}}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .pill{font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);padding:7px 12px;border-radius:999px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:36px 0 8px}
+  @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+  .stat{background:var(--bg-soft);border-radius:16px;padding:18px}
+  .stat b{font-family:"Bricolage Grotesque",sans-serif;font-size:30px;line-height:1;display:block}
+  .stat span{font-size:13px;color:var(--muted);font-weight:600;line-height:1.35;display:block;margin-top:6px}
+
+  section{padding:44px 0}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+  .sec-head p{color:var(--muted);max-width:520px;margin:0;font-size:16px}
+
+  /* Projects */
+  .project{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow);margin-bottom:22px}
+  .project-top{padding:26px 26px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .tag{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--chip);color:var(--chip-ink);padding:6px 10px;border-radius:999px;height:fit-content;white-space:nowrap}
+  .project h3{font-size:clamp(28px,4vw,40px);font-weight:800;max-width:16ch}
+  .project-role{color:var(--red);font-weight:700;margin-top:6px}
+  .project-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:0}
+  @media(max-width:820px){.project-grid{grid-template-columns:1fr}}
+  .project-body{padding:22px 26px 26px}
+  .formula{display:grid;gap:14px}
+  .formula div{border-top:1px solid var(--line);padding-top:12px}
+  .formula dt{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .formula dd{margin:4px 0 0;font-size:15.5px}
+  .formula dd.result{font-weight:700}
+  .visual{padding:20px;background:var(--bg-soft);display:flex;flex-direction:column;gap:12px;justify-content:center}
+  .cities{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .city{border-radius:14px;padding:16px 12px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between}
+  .city b{font-family:"Bricolage Grotesque",sans-serif;font-size:19px;line-height:1}
+  .city span{font-size:12px;font-weight:600;opacity:.75;line-height:1.3}
+  .city.ny{background:var(--ny)} .city.tokyo{background:var(--tokyo)} .city.utah{background:var(--utah)}
+  @media(prefers-color-scheme:dark){.city{color:#f5f5f0}}
+  .visual-note{font-size:13px;color:var(--muted);line-height:1.5}
+  .visual-note strong{color:var(--ink)}
+  /* Phone mock */
+  .phone-row{display:flex;gap:14px;align-items:center}
+  .phone{width:132px;flex:0 0 132px;aspect-ratio:9/16;background:#111;border-radius:20px;border:6px solid #111;color:#fff;padding:14px 10px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 14px 28px rgba(0,0,0,.22)}
+  .phone small{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+  .phone b{font-family:"Bricolage Grotesque",sans-serif;font-size:18px;line-height:1.05}
+  .phone .play{width:36px;height:36px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:14px}
+  .checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .checklist li{display:flex;gap:10px;font-size:15px;align-items:flex-start}
+  .checklist li::before{content:"✓";width:24px;height:24px;flex:0 0 24px;border-radius:50%;background:var(--green-bright);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:2px}
+
+  /* Two col */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:820px){.grid2{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--surface)}
+  .card h3{font-size:22px;margin-bottom:10px}
+  .card p,.card li{color:var(--muted);font-size:15.5px}
+  .card p strong,.card li strong{color:var(--ink)}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .skill{font-size:13.5px;font-weight:600;background:var(--bg-soft);border:1px solid var(--line);padding:8px 12px;border-radius:999px}
+  .exp-list{display:grid;gap:0}
+  .exp{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+  .exp:first-child{border-top:0;padding-top:4px}
+  .exp b{display:block}
+  .exp span{color:var(--muted);font-size:14px}
+  .exp time{font-family:"IBM Plex Mono",monospace;font-size:12px;white-space:nowrap;color:var(--muted);padding-top:3px}
+
+  /* GitHub box */
+  .github{background:var(--green);color:#fff;border-radius:22px;padding:28px;overflow:hidden}
+  @media(prefers-color-scheme:dark){.github{background:#0f2e25}}
+  .github h2{color:#fff;font-size:clamp(30px,5vw,44px)}
+  .github p{color:rgba(255,255,255,.82);max-width:620px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+  @media(max-width:820px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}}
+  .step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px}
+  .step b{font-family:"Bricolage Grotesque",sans-serif;font-size:22px;display:block}
+  .step span{font-size:14px;color:rgba(255,255,255,.85);line-height:1.45;display:block;margin-top:6px}
+  code{font-family:"IBM Plex Mono",monospace;font-size:.92em;background:rgba(0,0,0,.18);padding:2px 6px;border-radius:6px;word-break:break-all}
+  .on-light code{background:var(--bg-soft)}
+  .github-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn-white{background:#fff;color:#111;border-color:#fff}
+  .btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+  .toast{margin-top:14px;font-size:14px;font-weight:600;min-height:22px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top"><span class="brand-mark">EY</span><span class="name">Edward Yokoyama</span></a>
+    <nav class="nav" aria-label="Portfolio">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="eyebrow">Marketing Portfolio — University of Utah</div>
+      <h1>Brand, content &amp; social that <em>actually ships.</em></h1>
+      <p class="hero-sub">I'm <strong>Edward Yokoyama</strong> — Marketing major at the <strong>David Eccles School of Business</strong> (Business AI minor). I build brands from the inside: a Starbucks brand strategy, a fraternity TikTok people actually watch, and outreach that fills rooms.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the work ↓</a>
+        <a class="btn btn-secondary" href="https://github.com/edwardyokoyama-prog" target="_blank" rel="noopener">GitHub profile ↗</a>
+      </div>
+      <div class="hero-meta">
+        <span class="pill">📍 Salt Lake City, UT · Honolulu, HI</span>
+        <span class="pill">🎓 Eccles — Business Scholars</span>
+        <span class="pill">🏆 Dean's List ×2</span>
+        <span class="pill">🌏 Eccles Global — Japan &amp; Switzerland</span>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>n = 33</b><span>Survey behind the Starbucks Passport Series concept</span></div>
+        <div class="stat"><b>$15K</b><span>Pilot budget built into the Starbucks plan</span></div>
+        <div class="stat"><b>Top Sales</b><span>Psycho Bunny — Sales Associate performance</span></div>
+        <div class="stat"><b>3 Roles</b><span>Leadership: Director at Delta Chi &amp; AAPI in Business + Resident Advisor</span></div>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section id="work">
+      <div class="sec-head">
+        <h2>Selected work</h2>
+        <p>Three projects, one formula: challenge → what I did → result.</p>
+      </div>
+
+      <!-- 01 Starbucks -->
+      <article class="project">
+        <div class="project-top">
+          <div>
+            <h3>Starbucks — Make the City Mug a Passport</h3>
+            <p class="project-role">MKTG 4810 Brand Project · Team project, University of Utah</p>
+          </div>
+          <span class="tag">01 · Brand Strategy</span>
+        </div>
+        <div class="project-grid">
+          <div class="project-body">
+            <dl class="formula">
+              <div><dt>Challenge</dt><dd>The Been There / City Edition mugs are beloved souvenirs, but they sit on a shelf. How do you make them relevant to Gen Z collectors who live on their phones?</dd></div>
+              <div><dt>My role</dt><dd>Brand strategy and concept — research, personas, and the pilot plan, presented in a big-headline, one-idea-per-slide deck.</dd></div>
+              <div><dt>What I did</dt><dd>Built the <strong>Passport Series</strong> concept: collect a city, unlock the next. Created personas <strong>Maya &amp; Owen</strong>, ran a survey (<strong>n=33</strong>), and scoped a <strong>$15,000 pilot</strong> anchored on three hero cities.</dd></div>
+              <div><dt>Result</dt><dd class="result">A complete, pitch-ready brand system — research, personas, concept, and budget — not just a slide deck about mugs.</dd></div>
+            </dl>
+          </div>
+          <div class="visual" aria-label="Starbucks hero cities">
+            <div class="cities">
+              <div class="city ny"><b>New York</b><span>Light blue · Energy, first stamp in the passport</span></div>
+              <div class="city tokyo"><b>Tokyo</b><span>Soft pink · Design-led, most collectible</span></div>
+              <div class="city utah"><b>Utah</b><span>Peach · Home market, local pride angle</span></div>
+            </div>
+            <p class="visual-note"><strong>Design note:</strong> The whole deck is catered around the Been There vibe — city-tinted backgrounds and the mug artwork language throughout, with Amatic SC titles in Starbucks green. No clip-art, no filler slides.</p>
+            <p class="visual-note">Skills shown: consumer research · positioning · campaign budgeting · visual storytelling</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 Delta Chi -->
+      <article class="project">
+        <div class="project-top">
+          <div>
+            <h3>Delta Chi TikTok — Brotherhood, on the For You Page</h3>
+            <p class="project-role">Director of Brotherhood · Delta Chi, University of Utah</p>
+          </div>
+          <span class="tag">02 · Social / Content</span>
+        </div>
+        <div class="project-grid">
+          <div class="project-body">
+            <dl class="formula">
+              <div><dt>Challenge</dt><dd>Fraternity content is easy to ignore. It has to feel like real brotherhood, not an ad — and it has to be consistent enough to grow.</dd></div>
+              <div><dt>My role</dt><dd>Director of Brotherhood (2026) — I led the chapter's TikTok presence and the content ideas behind it.</dd></div>
+              <div><dt>What I did</dt><dd>Shot and posted phone-first, short-form video built around real moments, trends, and chapter life. Also promotes the Delta Chi Official Store with code <strong>EY44DCH</strong>.</dd></div>
+              <div><dt>Result</dt><dd class="result">A consistent, brotherhood-first TikTok presence that doubles as recruitment — planned, shot, and posted by a chapter leader, not an outside agency.</dd></div>
+            </dl>
+          </div>
+          <div class="visual">
+            <div class="phone-row">
+              <div class="phone"><small>● REC · TikTok</small><b>Real moments.<br>Not ads.</b><span class="play">▶</span></div>
+              <div>
+                <ul class="checklist">
+                  <li>Phone-first shooting &amp; editing (CapCut / TikTok)</li>
+                  <li>Trend-aware, but always on-brand for the chapter</li>
+                  <li>Content that doubles as recruitment</li>
+                </ul>
+                <p class="visual-note" style="margin-top:14px">Format: short, vertical, hook in the first two seconds — made to be watched, saved, and sent to a friend thinking about rush.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 AAPI -->
+      <article class="project">
+        <div class="project-top">
+          <div>
+            <h3>AAPI Student in Business — Outreach That Fills the Room</h3>
+            <p class="project-role">Director of Outreach · AAPI Student in Business, Eccles</p>
+          </div>
+          <span class="tag">03 · Outreach / Events</span>
+        </div>
+        <div class="project-grid">
+          <div class="project-body">
+            <dl class="formula">
+              <div><dt>Challenge</dt><dd>Student orgs don't fail on ideas, they fail on turnout. Outreach has to reach people where they already are.</dd></div>
+              <div><dt>My role</dt><dd>Director of Outreach — partnerships, promotion, and getting AAPI business students connected to opportunities.</dd></div>
+              <div><dt>What I did</dt><dd>Run outreach and promotion for events and community-building — flyers, social, and direct invites — aimed at Eccles students who wouldn't otherwise hear about them.</dd></div>
+              <div><dt>Result</dt><dd class="result">A visible, consistent presence for AAPI students in Eccles — the kind of community marketing brands say they want, done for real.</dd></div>
+            </dl>
+          </div>
+          <div class="visual">
+            <ul class="checklist">
+              <li><span><strong>Community first</strong> — outreach built on relationships, not just posts</span></li>
+              <li><span><strong>Cross-promotion</strong> — student orgs, Eccles channels, and word of mouth</span></li>
+              <li><span><strong>Same skill, different setting</strong> — audience, message, channel, follow-through</span></li>
+            </ul>
+            <p class="visual-note">Based at the David Eccles School of Business, University of Utah.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ABOUT + EXPERIENCE -->
+    <section id="about">
+      <div class="sec-head"><h2>About &amp; skills</h2><p>Retail floor, residence hall, and student leadership — I learn brands by working inside them.</p></div>
+      <div class="grid2">
+        <div class="card">
+          <h3>What I do best</h3>
+          <p>Brand storytelling, short-form social, and in-person selling. At <strong>Psycho Bunny</strong> I was a <strong>top sales performer</strong> (May 2025 – Aug 2026) — learning how people actually decide, not just how a deck says they do. As a <strong>Resident Advisor</strong> and <strong>Eccles BSE Ambassador</strong>, I do the other half of marketing every day: community, trust, and showing up.</p>
+          <div class="skills">
+            <span class="skill">Brand Strategy</span><span class="skill">Social Media &amp; TikTok</span><span class="skill">Content Creation</span><span class="skill">Consumer Research</span><span class="skill">Retail &amp; Sales</span><span class="skill">Event Outreach</span><span class="skill">Canva / Slides</span><span class="skill">CapCut</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Certifications &amp; tools</h3>
+          <div class="skills">
+            <span class="skill">Semrush SEO</span><span class="skill">Social Media &amp; Search</span><span class="skill">Ecommerce Marketing</span><span class="skill">AI Professional Skills</span><span class="skill">Microsoft 365</span><span class="skill">Google Workspace</span>
+          </div>
+          <p style="margin-top:14px">Education: <strong>University of Utah, David Eccles School of Business</strong> — Marketing major, Business AI minor, Business Scholars, Eccles Global (Japan &amp; Switzerland), Dean's List ×2. Also a practice player for <strong>Utah Women's Basketball</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" style="padding-top:8px">
+      <div class="card">
+        <h3>Experience snapshot</h3>
+        <div class="exp-list">
+          <div class="exp"><div><b>Resident Advisor</b><span>University of Utah</span></div><time>AUG 2026 — PRESENT</time></div>
+          <div class="exp"><div><b>Eccles BSE Ambassador</b><span>David Eccles School of Business</span></div><time>AUG 2025 — PRESENT</time></div>
+          <div class="exp"><div><b>Sales Associate — Top Sales</b><span>Psycho Bunny</span></div><time>MAY 2025 — AUG 2026</time></div>
+          <div class="exp"><div><b>Director of Outreach</b><span>AAPI Student in Business</span></div><time>ECCLES</time></div>
+          <div class="exp"><div><b>Director of Brotherhood</b><span>Delta Chi Fraternity</span></div><time>UNIV. OF UTAH</time></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="sec-head">
+        <h2>Let's talk Summer 2027</h2>
+        <p>I'm applying for Summer 2027 internships in marketing, brand, sports marketing, and hospitality — based in Hawaii, open to relocating anywhere in the US. If one of these projects caught your eye, I'd love to talk about it.</p>
+      </div>
+      <div class="hero-actions" style="margin-top:0">
+        <a class="btn btn-primary" href="https://github.com/edwardyokoyama-prog" target="_blank" rel="noopener">Find me on GitHub ↗</a>
+        <a class="btn btn-secondary" href="#work">See the work again ↑</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong style="color:var(--ink)">Edward Yokoyama</strong> — Marketing, University of Utah Eccles School of Business</span>
+    <span>Honolulu, HI · Salt Lake City, UT</span>
+  </div>
+</footer>
+
+</body>
+</html>
